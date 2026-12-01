@@ -31,7 +31,7 @@
 		"prettier-plugin-svelte": "^3.5.2",
 		"prettier-plugin-tailwindcss": "^0.8.1",
 		"svelte": "^5.57.3",
-		"svelte-check": "^4.7.7",
+		"svelte-check": "^4.7.8",
 		"svelte-copy": "^2.0.0",
 		"tailwindcss": "^4.3.3",
 		"typescript": "^6.0.3",
